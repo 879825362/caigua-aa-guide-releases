@@ -1,6 +1,6 @@
-# 菜瓜AA指南 v0.1.1
+# 菜瓜AA指南 v0.1.2
 
-新增 Windows x64，并更新 macOS Apple Silicon 版本。
+新增应用内更新下载与进度校验，并同步更新 macOS 与 Windows 版本。
 
 ![菜瓜AA指南主界面](https://raw.githubusercontent.com/879825362/caigua-aa-guide-releases/main/screenshots/main-dashboard.png)
 
@@ -18,9 +18,9 @@
 
 ## 下载
 
-- [macOS Apple Silicon（arm64）](https://github.com/879825362/caigua-aa-guide-releases/releases/download/v0.1.1/CaiguaAAGuide-macOS-arm64.zip)，SHA-256：`51e8c5b439fd3feb2c7d7336f6b3c5c5f971668d29c40e85325f91f32409ff69`
-- [Windows x64 Portable EXE](https://github.com/879825362/caigua-aa-guide-releases/releases/download/v0.1.1/CaiguaAAGuide-Windows-x64.exe)，SHA-256：`c68f717549b1732d075e36250206847281800e65c53376c7d5ecf8dcdb63e45a`
-- [Windows x64 免安装 ZIP](https://github.com/879825362/caigua-aa-guide-releases/releases/download/v0.1.1/CaiguaAAGuide-Windows-x64.zip)，SHA-256：`8ba06f9389a1b515947c81d2dc0d8420be3af1208223b3e8f7fdaf57c2683282`
+- [macOS Apple Silicon（arm64）](https://github.com/879825362/caigua-aa-guide-releases/releases/download/v0.1.2/CaiguaAAGuide-macOS-arm64.zip)，SHA-256：`9f8cbe79ef4f5829a5cf334be4755d884b211bf4cb8c00eecbdc7ae3559e1c80`
+- [Windows x64 Portable EXE](https://github.com/879825362/caigua-aa-guide-releases/releases/download/v0.1.2/CaiguaAAGuide-Windows-x64.exe)，SHA-256：`37bd23be1ffcb9dfc6360b622b38bd7f0442fd70016deb5a734a10585e1a0eaf`
+- [Windows x64 免安装 ZIP](https://github.com/879825362/caigua-aa-guide-releases/releases/download/v0.1.2/CaiguaAAGuide-Windows-x64.zip)，SHA-256：`3d46062614bbe68db76ad0fe06441d72cb2301aeff784c63d3eb4a37534dc8b1`
 
 ## macOS 首次打开提示
 
@@ -32,12 +32,24 @@
 
 ## 更新检查
 
-应用每次启动时检查 GitHub 最新正式版。发现新版后只提示并打开下载页面，不自动下载或覆盖安装。
+应用每次启动时检查 GitHub 最新正式版。发现新版后可以在软件内直接下载：
+
+- 显示文件名、已下载大小、总大小和百分比进度
+- 支持取消下载与失败重试
+- 下载完成自动核对 GitHub 提供的 SHA-256
+- 已下载且校验一致的文件不会重复下载
+- 完成后打开下载文件所在文件夹
+- 不会静默下载，也不会强制覆盖当前版本
 
 ## 更新内容
 
-- 新增 Windows x64 Portable EXE 与免安装 ZIP
-- 更新 macOS Apple Silicon 0.1.1
+- 新增应用内更新进度窗
+- 新增流式下载、取消、重试与进度显示
+- 新增 SHA-256 自动校验和失败文件清理
+- 新增已下载更新包复用
+- 新增在 Finder / 文件资源管理器中定位安装包
+- 更新 macOS Apple Silicon 0.1.2
+- 更新 Windows x64 Portable EXE 与免安装 ZIP
 - 修复分时成交额、换手率的数据源与展示
 - 日线当天成交额、换手率直接取实时行情
 - 历史日线元数据支持低频重试和长期本地缓存
