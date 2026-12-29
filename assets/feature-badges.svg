@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="48" viewBox="0 0 820 48" role="img" aria-label="macOS、Windows、本地存储、可选 AI、开源无关">
+  <g font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700">
+    <rect x="1" y="3" width="148" height="40" rx="20" fill="#102235" stroke="#5e7d96" stroke-opacity=".35"/>
+    <circle cx="24" cy="23" r="5" fill="#cbd7e1"/>
+    <text x="40" y="29" fill="#dce8f1">macOS</text>
+    <rect x="160" y="3" width="160" height="40" rx="20" fill="#102235" stroke="#5e7d96" stroke-opacity=".35"/>
+    <circle cx="183" cy="23" r="5" fill="#53d5ee"/>
+    <text x="199" y="29" fill="#dce8f1">Windows x64</text>
+    <rect x="331" y="3" width="165" height="40" rx="20" fill="#102235" stroke="#22d3a3" stroke-opacity=".35"/>
+    <circle cx="354" cy="23" r="5" fill="#22d3a3"/>
+    <text x="370" y="29" fill="#bff5e8">数据本地保存</text>
+    <rect x="507" y="3" width="150" height="40" rx="20" fill="#102235" stroke="#f2c85c" stroke-opacity=".35"/>
+    <circle cx="530" cy="23" r="5" fill="#f2c85c"/>
+    <text x="546" y="29" fill="#f5df9f">AI 完全可选</text>
+    <rect x="668" y="3" width="151" height="40" rx="20" fill="#102235" stroke="#ff536e" stroke-opacity=".35"/>
+    <circle cx="691" cy="23" r="5" fill="#ff536e"/>
+    <text x="707" y="29" fill="#ffc0cb">更新进度可视</text>
+  </g>
+</svg>

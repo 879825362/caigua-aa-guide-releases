@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="240" viewBox="0 0 1400 240" role="img" aria-label="经验从原始案例升级到 L1 已复盘、L2 个股模式、L3 跨股验证、L4 样本外验证和 L5 模拟前瞻验证">
+  <defs>
+    <linearGradient id="rail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60788e"/>
+      <stop offset=".5" stop-color="#22d3a3"/>
+      <stop offset="1" stop-color="#f2c85c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="240" rx="26" fill="#091421"/>
+  <rect x="1.5" y="1.5" width="1397" height="237" rx="24.5" fill="none" stroke="#7994ac" stroke-opacity=".24" stroke-width="3"/>
+  <text x="54" y="55" fill="#e8f2f9" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="900">经验不是“赚过一笔”就封神</text>
+  <text x="54" y="86" fill="#8399ad" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="16">逐级升级，样本不足、方向冲突、跨股不稳定都会降级或拦截提醒</text>
+  <line x1="110" y1="162" x2="1290" y2="162" stroke="url(#rail)" stroke-width="6" stroke-linecap="round"/>
+
+  <g font-family="PingFang SC,Microsoft YaHei,sans-serif" text-anchor="middle">
+    <g transform="translate(115 162)">
+      <circle r="25" fill="#142334" stroke="#7d95aa" stroke-width="3"/>
+      <text y="6" fill="#d3e0ea" font-size="17" font-weight="900">原始</text>
+      <text y="-43" fill="#9eb2c3" font-size="15" font-weight="700">回测/模拟案例</text>
+      <text y="52" fill="#6f8599" font-size="13">只归档，不生效</text>
+    </g>
+    <g transform="translate(350 162)">
+      <circle r="25" fill="#102b2c" stroke="#22d3a3" stroke-width="3"/>
+      <text y="6" fill="#9ff0de" font-size="18" font-weight="900">L1</text>
+      <text y="-43" fill="#9eb2c3" font-size="15" font-weight="700">人工确认复盘</text>
+      <text y="52" fill="#6f8599" font-size="13">进入有效样本</text>
+    </g>
+    <g transform="translate(585 162)">
+      <circle r="25" fill="#102b2c" stroke="#22d3a3" stroke-width="3"/>
+      <text y="6" fill="#9ff0de" font-size="18" font-weight="900">L2</text>
+      <text y="-43" fill="#9eb2c3" font-size="15" font-weight="700">个股模式</text>
+      <text y="52" fill="#6f8599" font-size="13">至少 8 个样本</text>
+    </g>
+    <g transform="translate(820 162)">
+      <circle r="27" fill="#12342f" stroke="#2fe1b2" stroke-width="4"/>
+      <text y="6" fill="#c3fff2" font-size="18" font-weight="900">L3</text>
+      <text y="-45" fill="#c3fff2" font-size="15" font-weight="800">跨股验证</text>
+      <text y="54" fill="#6f8599" font-size="13">3 只股票 / 12 笔</text>
+    </g>
+    <g transform="translate(1055 162)">
+      <circle r="25" fill="#182737" stroke="#f2c85c" stroke-width="3"/>
+      <text y="6" fill="#f6e2a5" font-size="18" font-weight="900">L4</text>
+      <text y="-43" fill="#9eb2c3" font-size="15" font-weight="700">样本外验证</text>
+      <text y="52" fill="#6f8599" font-size="13">跨越时间区间</text>
+    </g>
+    <g transform="translate(1290 162)">
+      <circle r="25" fill="#2a2021" stroke="#ff6e85" stroke-width="3"/>
+      <text y="6" fill="#ffc2cc" font-size="18" font-weight="900">L5</text>
+      <text y="-43" fill="#9eb2c3" font-size="15" font-weight="700">模拟盘前瞻</text>
+      <text y="52" fill="#6f8599" font-size="13">未来数据验证</text>
+    </g>
+  </g>
+</svg>
