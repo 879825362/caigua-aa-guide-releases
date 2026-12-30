@@ -1,6 +1,6 @@
-# 菜瓜AA指南 v0.1.3
+# 菜瓜AA指南 v0.1.4
 
-修复桌面版关闭重开后自选股、画线、提醒和回测标记丢失的问题，并自动迁移旧版本设置。
+新增已收盘分钟 K 线自动缓存，网页端和桌面端同步生效。
 
 ![菜瓜AA指南主界面](https://raw.githubusercontent.com/879825362/caigua-aa-guide-releases/main/screenshots/main-dashboard.png)
 
@@ -18,9 +18,9 @@
 
 ## 下载
 
-- [macOS Apple Silicon（arm64）](https://github.com/879825362/caigua-aa-guide-releases/releases/download/v0.1.3/CaiguaAAGuide-macOS-arm64.zip)，SHA-256：`297a7b0dbbdfa646f9c96241ba706babbca9d6069284fa72627eb965ebd1978e`
-- [Windows x64 Portable EXE](https://github.com/879825362/caigua-aa-guide-releases/releases/download/v0.1.3/CaiguaAAGuide-Windows-x64.exe)，SHA-256：`215ea49420e58190fd97518982b33735684d9b0469c9a9f5d5fa8527a93ca643`
-- [Windows x64 免安装 ZIP](https://github.com/879825362/caigua-aa-guide-releases/releases/download/v0.1.3/CaiguaAAGuide-Windows-x64.zip)，SHA-256：`b31a5382f63b35c8a9423ef94988764ab66ea9a6182d1afb6a4d897ab980b590`
+- [macOS Apple Silicon（arm64）](https://github.com/879825362/caigua-aa-guide-releases/releases/download/v0.1.4/CaiguaAAGuide-macOS-arm64.zip)，SHA-256：`0ddb0b980e8889cafca47e21a0fee735b375bf2ed380617f3871cb284f62ce64`
+- [Windows x64 Portable EXE](https://github.com/879825362/caigua-aa-guide-releases/releases/download/v0.1.4/CaiguaAAGuide-Windows-x64.exe)，SHA-256：`ea664304b96c0838fbfe1b1c4b5416272546efa36f5e33d8ece6f532e595ee56`
+- [Windows x64 免安装 ZIP](https://github.com/879825362/caigua-aa-guide-releases/releases/download/v0.1.4/CaiguaAAGuide-Windows-x64.zip)，SHA-256：`baf6bc99c774462d434f5d0e36409b01805b60134adac312c787fefaaf4d5950`
 
 ## macOS 首次打开提示
 
@@ -43,12 +43,20 @@
 
 ## 更新内容
 
+- 新增 5/15/60 分钟已收盘 K 线磁盘缓存
+- 只缓存已经收盘的分钟柱子，当天盘中未完成柱子不落盘
+- 15:05 收盘后，当天完整分钟数据才允许写入历史缓存
+- 每只打开过的股票按代码、周期自动独立缓存
+- 分钟缓存保留 OHLCV、成交额和换手率
+- 腾讯与东方分钟接口都失败时，可回退最近一组已收盘缓存
+- 按周期限制缓存数量，防止长期无限膨胀
+- 网页端与桌面端共用同一缓存机制
 - 使用固定 `caigua://app/` 页面来源，内部随机服务端口不再影响本地设置存储
 - 修复关闭重开后自选股、画线、提醒规则、回测标记和指标偏好丢失
 - 自动扫描并迁移旧随机端口下的 `ashare-workbench-*` 本地设置
 - 迁移完成后写入标记，后续启动不会重复扫描
 - 保留经验卡、模拟账户、API 配置等本机服务端数据
-- 更新 macOS Apple Silicon 0.1.3
+- 更新 macOS Apple Silicon 0.1.4
 - 更新 Windows x64 Portable EXE 与免安装 ZIP
 - 新增应用内更新进度窗
 - 新增流式下载、取消、重试与进度显示
